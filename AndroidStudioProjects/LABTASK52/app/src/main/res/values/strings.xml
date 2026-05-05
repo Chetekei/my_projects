@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">LABTASK5</string>
+    <string name="q1_text">Capital of Kenya?</string>
+    <string name="q1_op1">Nairobi</string>
+    <string name="q1_op2">Mombasa</string>
+    <string name="q1_op3">Kisumu</string>
+    <string name="q1_op4">Nakuru</string>
+    <string name="q2_text">2 + 2 = ?</string>
+    <string name="q2_op1">3</string>
+    <string name="q2_op2">4</string>
+    <string name="q2_op3">5</string>
+    <string name="q2_op4">6</string>
+    <string name="q3_text">Largest planet?</string>
+    <string name="q3_op1">Earth</string>
+    <string name="q3_op2">Mars</string>
+    <string name="q3_op3">Jupiter</string>
+    <string name="q3_op4">Venus</string>
+    <string name="q4_text">Water formula?</string>
+    <string name="q4_op1">CO2</string>
+    <string name="q4_op2">H2O</string>
+    <string name="q4_op3">O2</string>
+    <string name="q4_op4">NaCl</string>
+    <string name="q5_text">Sun is a?</string>
+    <string name="q5_op1">Planet</string>
+    <string name="q5_op2">Star</string>
+    <string name="q5_op3">Moon</string>
+    <string name="q5_op4">Asteroid</string>
+    <string name="score_text">You scored %1$d / %2$d</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_next">Next</string>
+</resources>
